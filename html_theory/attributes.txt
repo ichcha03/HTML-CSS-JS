@@ -1,6 +1,0 @@
-attributes: add extra details to the tag
-more info
-<html lang = "en">
-language = english is the attributes
-left attribute name = right"attribute value"
-
